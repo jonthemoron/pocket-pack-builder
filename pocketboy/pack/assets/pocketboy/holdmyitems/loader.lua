@@ -1,0 +1,5 @@
+Loader:load("pocketboy:holdmyitems/settings.lua", "item")
+Loader:load("pocketboy:holdmyitems/rom.lua", "item")
+Loader:load("pocketboy:holdmyitems/core.lua", "item")
+Loader:load("pocketboy:holdmyitems/sounds.lua", "item")
+Loader:load("pocketboy:holdmyitems/main.lua", "item")

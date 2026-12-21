@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "pack_format": 55,
+    "description": "A wide pocket game console for Hold My Items\nHold an item named \"Game Boy Advance\"",
+    "supported_formats": { "min_inclusive": 55, "max_inclusive": 199 },
+    "min_format": 55,
+    "max_format": 199
+  }
+}

@@ -1,0 +1,2602 @@
+{
+ "pocketboy.d0_0": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_0",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_1": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_1",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_2": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_3": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_3",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_4": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_4",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_5": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_5",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_6": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_6",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_7": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_7",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_8": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_8",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_9": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_9",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_10": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_10",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_11": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_11",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_12": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_12",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_13": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_13",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_14": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_14",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_15": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_15",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_16": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_16",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_17": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_17",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_18": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_18",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_19": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_19",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_20": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_20",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_21": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_21",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_22": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_22",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_23": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_23",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_24": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_24",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_25": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_25",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_26": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_26",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_27": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_27",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_28": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_28",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_29": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_29",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_30": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_30",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d0_31": {
+  "sounds": [
+   {
+    "name": "pocketboy/d0_31",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_0": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_0",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_1": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_1",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_2": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_3": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_3",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_4": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_4",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_5": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_5",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_6": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_6",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_7": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_7",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_8": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_8",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_9": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_9",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_10": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_10",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_11": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_11",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_12": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_12",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_13": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_13",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_14": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_14",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_15": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_15",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_16": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_16",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_17": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_17",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_18": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_18",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_19": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_19",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_20": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_20",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_21": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_21",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_22": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_22",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_23": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_23",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_24": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_24",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_25": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_25",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_26": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_26",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_27": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_27",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_28": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_28",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_29": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_29",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_30": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_30",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d1_31": {
+  "sounds": [
+   {
+    "name": "pocketboy/d1_31",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_0": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_0",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_1": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_1",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_2": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_3": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_3",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_4": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_4",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_5": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_5",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_6": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_6",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_7": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_7",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_8": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_8",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_9": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_9",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_10": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_10",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_11": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_11",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_12": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_12",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_13": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_13",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_14": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_14",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_15": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_15",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_16": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_16",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_17": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_17",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_18": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_18",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_19": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_19",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_20": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_20",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_21": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_21",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_22": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_22",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_23": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_23",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_24": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_24",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_25": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_25",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_26": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_26",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_27": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_27",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_28": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_28",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_29": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_29",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_30": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_30",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.d2_31": {
+  "sounds": [
+   {
+    "name": "pocketboy/d2_31",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_0": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_0",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_1": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_1",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_2": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_3": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_3",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_4": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_4",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_5": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_5",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_6": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_6",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_7": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_7",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_8": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_8",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_9": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_9",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_10": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_10",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_11": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_11",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_12": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_12",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_13": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_13",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_14": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_14",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_15": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_15",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_16": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_16",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_17": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_17",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_18": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_18",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_19": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_19",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_20": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_20",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_21": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_21",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_22": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_22",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_23": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_23",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_24": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_24",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_25": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_25",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_26": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_26",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_27": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_27",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_28": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_28",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_29": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_29",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_30": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_30",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.s_31": {
+  "sounds": [
+   {
+    "name": "pocketboy/s_31",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n15_0": {
+  "sounds": [
+   {
+    "name": "pocketboy/n15_0_0",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_0_1",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_0_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n7_0": {
+  "sounds": [
+   {
+    "name": "pocketboy/n7_0",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n15_1": {
+  "sounds": [
+   {
+    "name": "pocketboy/n15_1_0",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_1_1",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_1_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n7_1": {
+  "sounds": [
+   {
+    "name": "pocketboy/n7_1",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n15_2": {
+  "sounds": [
+   {
+    "name": "pocketboy/n15_2_0",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_2_1",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_2_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n7_2": {
+  "sounds": [
+   {
+    "name": "pocketboy/n7_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n15_3": {
+  "sounds": [
+   {
+    "name": "pocketboy/n15_3_0",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_3_1",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_3_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n7_3": {
+  "sounds": [
+   {
+    "name": "pocketboy/n7_3",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n15_4": {
+  "sounds": [
+   {
+    "name": "pocketboy/n15_4_0",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_4_1",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_4_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n7_4": {
+  "sounds": [
+   {
+    "name": "pocketboy/n7_4",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n15_5": {
+  "sounds": [
+   {
+    "name": "pocketboy/n15_5_0",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_5_1",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_5_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n7_5": {
+  "sounds": [
+   {
+    "name": "pocketboy/n7_5",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n15_6": {
+  "sounds": [
+   {
+    "name": "pocketboy/n15_6_0",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_6_1",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_6_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n7_6": {
+  "sounds": [
+   {
+    "name": "pocketboy/n7_6",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n15_7": {
+  "sounds": [
+   {
+    "name": "pocketboy/n15_7_0",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_7_1",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_7_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n7_7": {
+  "sounds": [
+   {
+    "name": "pocketboy/n7_7",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n15_8": {
+  "sounds": [
+   {
+    "name": "pocketboy/n15_8_0",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_8_1",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_8_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n7_8": {
+  "sounds": [
+   {
+    "name": "pocketboy/n7_8",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n15_9": {
+  "sounds": [
+   {
+    "name": "pocketboy/n15_9_0",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_9_1",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_9_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n7_9": {
+  "sounds": [
+   {
+    "name": "pocketboy/n7_9",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n15_10": {
+  "sounds": [
+   {
+    "name": "pocketboy/n15_10_0",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_10_1",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_10_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n7_10": {
+  "sounds": [
+   {
+    "name": "pocketboy/n7_10",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n15_11": {
+  "sounds": [
+   {
+    "name": "pocketboy/n15_11_0",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_11_1",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_11_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n7_11": {
+  "sounds": [
+   {
+    "name": "pocketboy/n7_11",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n15_12": {
+  "sounds": [
+   {
+    "name": "pocketboy/n15_12_0",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_12_1",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_12_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n7_12": {
+  "sounds": [
+   {
+    "name": "pocketboy/n7_12",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n15_13": {
+  "sounds": [
+   {
+    "name": "pocketboy/n15_13_0",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_13_1",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_13_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n7_13": {
+  "sounds": [
+   {
+    "name": "pocketboy/n7_13",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n15_14": {
+  "sounds": [
+   {
+    "name": "pocketboy/n15_14_0",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_14_1",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_14_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n7_14": {
+  "sounds": [
+   {
+    "name": "pocketboy/n7_14",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n15_15": {
+  "sounds": [
+   {
+    "name": "pocketboy/n15_15_0",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_15_1",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_15_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n7_15": {
+  "sounds": [
+   {
+    "name": "pocketboy/n7_15",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n15_16": {
+  "sounds": [
+   {
+    "name": "pocketboy/n15_16_0",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_16_1",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_16_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n7_16": {
+  "sounds": [
+   {
+    "name": "pocketboy/n7_16",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n15_17": {
+  "sounds": [
+   {
+    "name": "pocketboy/n15_17_0",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_17_1",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_17_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n7_17": {
+  "sounds": [
+   {
+    "name": "pocketboy/n7_17",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n15_18": {
+  "sounds": [
+   {
+    "name": "pocketboy/n15_18_0",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_18_1",
+    "preload": true
+   },
+   {
+    "name": "pocketboy/n15_18_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.n7_18": {
+  "sounds": [
+   {
+    "name": "pocketboy/n7_18",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_0_0": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_0_0",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_0_0": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_0_0",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_0_1": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_0_1",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_0_1": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_0_1",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_0_2": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_0_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_0_2": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_0_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_0_3": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_0_3",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_0_3": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_0_3",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_0_4": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_0_4",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_0_4": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_0_4",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_0_5": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_0_5",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_0_5": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_0_5",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_0_6": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_0_6",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_0_6": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_0_6",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_1_0": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_1_0",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_1_0": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_1_0",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_1_1": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_1_1",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_1_1": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_1_1",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_1_2": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_1_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_1_2": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_1_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_1_3": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_1_3",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_1_3": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_1_3",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_1_4": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_1_4",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_1_4": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_1_4",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_1_5": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_1_5",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_1_5": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_1_5",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_1_6": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_1_6",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_1_6": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_1_6",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_2_0": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_2_0",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_2_0": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_2_0",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_2_1": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_2_1",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_2_1": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_2_1",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_2_2": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_2_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_2_2": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_2_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_2_3": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_2_3",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_2_3": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_2_3",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_2_4": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_2_4",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_2_4": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_2_4",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_2_5": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_2_5",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_2_5": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_2_5",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_2_6": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_2_6",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_2_6": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_2_6",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_3_0": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_3_0",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_3_0": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_3_0",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_3_1": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_3_1",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_3_1": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_3_1",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_3_2": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_3_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_3_2": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_3_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_3_3": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_3_3",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_3_3": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_3_3",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_3_4": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_3_4",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_3_4": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_3_4",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_3_5": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_3_5",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_3_5": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_3_5",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_3_6": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_3_6",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_3_6": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_3_6",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_4_0": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_4_0",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_4_0": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_4_0",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_4_1": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_4_1",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_4_1": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_4_1",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_4_2": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_4_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_4_2": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_4_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_4_3": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_4_3",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_4_3": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_4_3",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_4_4": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_4_4",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_4_4": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_4_4",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_4_5": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_4_5",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_4_5": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_4_5",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_4_6": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_4_6",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_4_6": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_4_6",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_5_0": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_5_0",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_5_0": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_5_0",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_5_1": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_5_1",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_5_1": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_5_1",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_5_2": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_5_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_5_2": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_5_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_5_3": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_5_3",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_5_3": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_5_3",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_5_4": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_5_4",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_5_4": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_5_4",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_5_5": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_5_5",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_5_5": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_5_5",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_5_6": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_5_6",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_5_6": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_5_6",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_6_0": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_6_0",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_6_0": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_6_0",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_6_1": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_6_1",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_6_1": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_6_1",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_6_2": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_6_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_6_2": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_6_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_6_3": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_6_3",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_6_3": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_6_3",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_6_4": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_6_4",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_6_4": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_6_4",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_6_5": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_6_5",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_6_5": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_6_5",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_6_6": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_6_6",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_6_6": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_6_6",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_7_0": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_7_0",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_7_0": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_7_0",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_7_1": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_7_1",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_7_1": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_7_1",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_7_2": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_7_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_7_2": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_7_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_7_3": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_7_3",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_7_3": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_7_3",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_7_4": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_7_4",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_7_4": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_7_4",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_7_5": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_7_5",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_7_5": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_7_5",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_7_6": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_7_6",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_7_6": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_7_6",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_8_0": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_8_0",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_8_0": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_8_0",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_8_1": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_8_1",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_8_1": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_8_1",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_8_2": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_8_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_8_2": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_8_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_8_3": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_8_3",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_8_3": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_8_3",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_8_4": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_8_4",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_8_4": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_8_4",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_8_5": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_8_5",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_8_5": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_8_5",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_8_6": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_8_6",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_8_6": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_8_6",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_9_0": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_9_0",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_9_0": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_9_0",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_9_1": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_9_1",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_9_1": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_9_1",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_9_2": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_9_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_9_2": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_9_2",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_9_3": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_9_3",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_9_3": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_9_3",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_9_4": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_9_4",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_9_4": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_9_4",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_9_5": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_9_5",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_9_5": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_9_5",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h15_9_6": {
+  "sounds": [
+   {
+    "name": "pocketboy/h15_9_6",
+    "preload": true
+   }
+  ]
+ },
+ "pocketboy.h7_9_6": {
+  "sounds": [
+   {
+    "name": "pocketboy/h7_9_6",
+    "preload": true
+   }
+  ]
+ }
+}

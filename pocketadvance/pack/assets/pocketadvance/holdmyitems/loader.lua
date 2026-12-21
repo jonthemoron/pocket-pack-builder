@@ -1,0 +1,7 @@
+Loader:load("pocketadvance:holdmyitems/settings.lua", "item")
+Loader:load("pocketadvance:holdmyitems/rom.lua", "item")
+Loader:load("pocketadvance:holdmyitems/gbsounds.lua", "item")
+Loader:load("pocketadvance:holdmyitems/cpu.lua", "item")
+Loader:load("pocketadvance:holdmyitems/video.lua", "item")
+Loader:load("pocketadvance:holdmyitems/sound.lua", "item")
+Loader:load("pocketadvance:holdmyitems/main.lua", "item")

@@ -1,0 +1,21 @@
+__pycache__/
+out/
+# finished packs, games and saves never belong here
+*.zip
+*.sav
+*.srm
+*.gb
+*.gbc
+*.gba
+holdmyitems_options.json
+# except the small demo and test games made for this project
+!/pocketadvance/demo/demo.gba
+!/pocketadvance/tests/link/link_a.gba
+!/pocketadvance/tests/link/link_b.gba
+!/pocketboy/demo.gb
+!/pocketboy/demo_color.gbc
+!/pocketboy/tests/link_answer.gb
+!/pocketboy/tests/link_send.gb
+!/pocketboy/tests/save_test.gb
+/pocketboy/tests/core_test_build.lua
+*.class
