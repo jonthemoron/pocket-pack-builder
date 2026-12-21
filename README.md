@@ -31,7 +31,7 @@ More about each pack: [Pocket Console](pocketboy/README.md) (Game Boy and Color)
 
 ## Credits
 
-Made by Jon. This is not an official Hold My Items tool, and it has nothing to do with Nintendo. It contains no commercial games.
+Made by jonthemoron. This is not an official Hold My Items add-on, and it has no affiliation with Nintendo. It contains no commercial games.
 
 Pocket Advance contains a build of [mGBA](https://mgba.io) 0.10.5 by Vicki Pfau and others, under the Mozilla Public License 2.0.
 Its licence and the changed source code are in `pocketadvance/emulator/`.
