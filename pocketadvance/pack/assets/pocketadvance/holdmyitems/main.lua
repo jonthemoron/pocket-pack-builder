@@ -264,7 +264,7 @@ local function newConsole(ROM, slot, hand)
     ---------------------------------------------------------------- particles
     local OPTIONS = {
         anchor = "screen", follow = "attached", hand = hand,
-        light = "fullbright", blend = "alpha",
+        light = "fullbright", blend = "alpha", layer = "interface",   -- shaders can't paint over it
         collision = false, occlude = false, persistent = true,
         size = 1, pos = {}, quad = {}, uv = { 0, 0, 1, 0, 1, 1, 0, 1 },
     }
