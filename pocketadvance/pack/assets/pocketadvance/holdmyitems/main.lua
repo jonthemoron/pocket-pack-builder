@@ -37,11 +37,25 @@ local supported = particles.canvas and config.set and files and realTime
 local running = shared.pocketadvance_games or {}  -- the games by id, they carry on through a resource reload
 shared.pocketadvance_games = running
 
+-- How many frames are due, 60 for every second that has passed. Counting ticks or steps isn't enough: versions of
+-- Hold My Items differ in their steps per tick, and a busy game leaves out whole ticks.
+local MOST = 9                          -- frames in one tick, for catching up
+local function newClock()
+    local last
+    return function()
+        local t = realTime.now()
+        local passed = last and t - last or 0.05
+        last = t
+        if passed < 0 or passed > 0.5 then passed = 0.05 end     -- the game was paused
+        return passed * 60
+    end
+end
+
 -- Everything about the console in one hand.
 local function newConsole(ROM, slot, hand)
     ---------------------------------------------------------------- game
     local canvas = ROM and supported and particles.canvas("screen" .. slot, W, H)
-    local speaker = canvas and addon and CFG.volume > 0 and addon.stream("pocketadvance:game", 32768, 2)
+    local speaker = canvas and addon and CFG.volume > 0 and addon.stream("pocketadvance:game" .. slot, 32768, 2)
     if speaker then speaker:volume(CFG.volume) end
 
     local KEY = ROM and "save." .. ROM.id
@@ -99,14 +113,26 @@ local function newConsole(ROM, slot, hand)
         function g.show()
             p:draw(g.canvas, p:call("picture"))
             g.canvas:show()
+            g.sound()
+        end
+        function g.sound()
             local n = p:call("soundFrames")
             if g.speaker and n > 0 then g.speaker:play(p, p:call("sound"), n) end
         end
-        -- 3 steps per tick and 20 ticks per second make 60 frames, and the last one is shown
+        local clock, owed = newClock(), 0.5
+        -- calls run(draw) for each frame that is due, only the last one is drawn
+        function g.frames(run)
+            owed = math.min(owed + clock(), MOST + 0.5)
+            local n = math.floor(owed)
+            for i = 1, n do
+                run(i == n)
+                if i % 6 == 0 then g.sound() end        -- the emulator only has room for 7 frames of sound
+            end
+            owed = owed - n
+            return n > 0
+        end
         function g.step(keys)
-            local last = context.step == context.steps - 1
-            p:call("frame", keys, last)
-            if last then g.show() end
+            if g.frames(function(draw) p:call("frame", keys, draw) end) then g.show() end
         end
         -- for the link cable, see console.c
         g.keys, g.player = 0, -1
@@ -134,7 +160,8 @@ local function newConsole(ROM, slot, hand)
     local function luaGame()
         local g = { id = ROM.id, from = ROM.start }
         local m
-        local owed, draw, sinceDrawn = 0, nil, 0
+        local owed, draw, sinceDrawn = 0.5, nil, 0
+        local clock = newClock()
         local speed = 3                     -- frames per tick lately, 3 is full speed
         local stop = 0
         local now = realTime.now
@@ -157,12 +184,11 @@ local function newConsole(ROM, slot, hand)
         end
         function g.colors() end
         function g.step(keys)
-            if not context.firstStep then return end
             stop = now() + CFG.luaTime / 1000
-            owed = math.min(owed + 3, 6)    -- catches up after a short hiccup
+            owed = math.min(owed + clock(), MOST + 0.5)
             m.setKeys(keys)
             local n = 0
-            while owed > 0 do
+            while owed >= 1 do
                 if draw == nil then
                     draw = sinceDrawn >= (speed > 2.6 and 2 or 5)
                 end
@@ -171,7 +197,7 @@ local function newConsole(ROM, slot, hand)
                 sinceDrawn = draw and 0 or sinceDrawn + 1
                 draw = nil
                 owed, n = owed - 1, n + 1
-                if owed > 0 and late() then break end
+                if owed >= 1 and late() then break end
             end
             speed = speed * 0.95 + n * 0.05
             g.speed = speed
@@ -396,7 +422,7 @@ local function newConsole(ROM, slot, hand)
     return self
     end
 
----------------------------------------------------------------- update: 3 steps per game tick, for each hand
+---------------------------------------------------------------- update, for each hand
 local consoles = {}                     -- by hand
 local focus = "MAIN_HAND"               -- the console that gets the keys
 local swapHeld = false
@@ -449,17 +475,18 @@ function update()
     if not c then return end
     c.place(o ~= nil, o ~= nil and o.zoomed() and focus == other)
     local keys = c.begin(context.firstStep, focus == hand)
-    if not keys then return end
+    if not keys or not context.firstStep then return end        -- all frames of a tick run in its first step
 
     local g = c.game()
     local og = o and o.game()
     local linked = g.run and og and og.run and og.started
-    local last = context.step == context.steps - 1
     if not linked then
         if g.cable then g.cable(-1) end
         g.step(keys)
         return
     end
-    if hand == "MAIN_HAND" then runLinked(g, og, last) end    -- the main hand runs both
-    if last then g.show() end
+    if hand == "MAIN_HAND" and g.frames(function(draw) runLinked(g, og, draw) end) then     -- the main hand runs both
+        g.show()
+        og.show()
+    end
 end

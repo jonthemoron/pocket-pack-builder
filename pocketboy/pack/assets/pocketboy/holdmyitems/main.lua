@@ -587,11 +587,26 @@ local function newConsole(ROM, slot, hand)
     return self
 end
 
----------------------------------------------------------------- update: 3 steps per game tick, for each hand
+---------------------------------------------------------------- update, for each hand
 local consoles = {}                     -- by hand
 local focus = "MAIN_HAND"               -- the console that gets the keys
 local swapHeld = false
 local keyHeld = signals and signals.keyHeld or function(code) return keybind.isKeyPressed(code) end
+
+-- How many frames are due, 60 for every second that has passed. Counting ticks or steps isn't enough: versions of
+-- Hold My Items differ in their steps per tick, and a busy game leaves out whole ticks.
+local MOST = 6                          -- frames in one tick, for catching up
+local now = realTime and realTime.now    -- older versions don't have it, there a tick is 3 frames
+local function newClock()
+    local last
+    return function()
+        local t = now and now() or last and last + 0.05 or 0
+        local passed = last and t - last or 0.05
+        last = t
+        if passed < 0 or passed > 0.5 then passed = 0.05 end     -- the game was paused
+        return passed * 60
+    end
+end
 
 -- Both consoles run in turns of 228 cycles (two lines of the screen), so they can talk over the link cable.
 local function runLinked(a, b, draw)
@@ -628,16 +643,26 @@ function update()
     if not c then return end
     c.place(o ~= nil, o ~= nil and o.zoomed() and focus == other)
     if not c.begin(context.firstStep, focus == hand) then return end
+    if not context.firstStep then return end                    -- all frames of a tick run in its first step
 
-    -- 3 steps per tick and 20 ticks per second make 60 frames, and the last one is shown
-    local last = context.step == context.steps - 1
     local m = c.machine()
     local pair = o and o.ready() and o.machine()
-    if not pair then
-        m.link = nil
-        m.frame(last)
-    elseif hand == "MAIN_HAND" then
-        runLinked(m, pair, last)                -- the main hand runs both
+    if pair and hand ~= "MAIN_HAND" then return end             -- the main hand runs both
+    c.clock = c.clock or newClock()
+    c.owed = math.min((c.owed or 0.5) + c.clock(), MOST + 0.5)
+    local n = math.floor(c.owed)
+    if n == 0 then return end
+    c.owed = c.owed - n
+    if not pair then m.link = nil end
+    local start = now and now() or 0
+    local late = false
+    for i = 1, n do
+        -- a computer that is too slow for this gives up the rest, or it would never catch up
+        late = i > 3 and now and now() - start > 0.035
+        local draw = late or i == n
+        if pair then runLinked(m, pair, draw) else m.frame(draw) end
+        if late then break end
     end
-    if last then c.finish() end
+    c.finish()
+    if pair then o.finish() end
 end
